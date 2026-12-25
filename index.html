@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Humanizing - make AI text sound natural</title>
+  <meta name="description" content="Paste AI-written text and get a natural, human-sounding version. Free, powered by Clever AI Humanizer.">
+  <style>
+    :root {
+      --bg: #f7f6f2;
+      --text: #1d1d1b;
+      --muted: #6b6a64;
+      --accent: #0e7b54;
+      --card: #ffffff;
+      --border: #e4e2da;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141413;
+        --text: #f1f0ea;
+        --muted: #a3a29b;
+        --accent: #3fbf8a;
+        --card: #1e1e1c;
+        --border: #2e2e2b;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header, main, footer {
+      width: 100%;
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    header {
+      padding-top: 28px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1.1rem;
+    }
+    .logo {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--accent);
+      display: grid;
+      place-items: center;
+      color: #fff;
+      font-size: 0.95rem;
+    }
+    .hero { padding: 56px 0 28px; }
+    h1 {
+      font-size: clamp(2rem, 5vw, 2.8rem);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      margin-bottom: 14px;
+    }
+    .hero p { color: var(--muted); font-size: 1.1rem; max-width: 560px; }
+    .tool {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 8px;
+      margin-bottom: 40px;
+    }
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+      margin-bottom: 56px;
+    }
+    .step {
+      border-top: 2px solid var(--accent);
+      padding-top: 12px;
+    }
+    .step b { display: block; margin-bottom: 4px; }
+    .step span { color: var(--muted); font-size: 0.95rem; }
+    footer {
+      margin-top: auto;
+      padding-bottom: 28px;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+    footer a { color: inherit; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">H</div>
+    Humanizing
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Make AI text sound like you wrote it.</h1>
+      <p>Paste your text, press Humanize, and get a clearer, more natural version in seconds. Free, with no sign-up.</p>
+    </section>
+
+    <section class="tool">
+      <!-- Replace YOUR-WIDGET-ID with the ID from cleverhumanizer.ai/api -->
+      <div data-clever-widget="c4f76d15ce9e43a4a07ba69c4f8d0d1c" data-theme="auto"></div>
+      <script src="https://widgets.cleverhumanizer.ai/widget.js" async></script>
+    </section>
+
+    <section class="steps">
+      <div class="step"><b>1. Paste</b><span>Add at least 30 words, up to 1,500 per run.</span></div>
+      <div class="step"><b>2. Humanize</b><span>The text is rewritten to read more naturally.</span></div>
+      <div class="step"><b>3. Review</b><span>Check names, numbers and facts before you use it.</span></div>
+    </section>
+  </main>
+
+  <footer>
+    Humanizing uses <a href="https://cleverhumanizer.ai/" rel="noopener">Clever AI Humanizer</a>. By using it you agree to Clever's <a href="https://cleverhumanizer.ai/terms" rel="noopener">Terms</a>.
+  </footer>
+</body>
+</html>
